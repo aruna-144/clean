@@ -1,0 +1,7 @@
+candidate_id,name,email,phone,experience,salary,applied_role,location,status
+101,aruna devi,aruna@gmail.com,9876543210,2,30000,data sci,chennai,hired
+102,ARUNA DEVI,aruna@gmail.com,9876543210,two,30k,Data Sci,Chennai,HIRED
+103,,ravi@gmail,98765,5,70000,Data Engg,banglore,rejected
+104,Ravi,ravi@gmail.com,9876543211,-1,0,data engg,Bengaluru,pending
+105,Meena,,9876543212,3,45000,DATA SCI,CHENNAI,hired
+106,Meena,meena@gmail.com,abcdef,3.5,45000,Data-Science,Chennai,hired
